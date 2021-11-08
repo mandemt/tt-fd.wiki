@@ -23,7 +23,9 @@ svg rect {
 
 Resultaat:
 
-screenshot
+ <img src="https://github.com/mandemt/tt-fd/blob/main/images/svgsquare.png" width="200"></img>
+
+
 
 ### Circle
 
@@ -49,7 +51,9 @@ svg cirlce{
 
 Resultaat:
 
-screenshot
+ <img src="https://github.com/mandemt/tt-fd/blob/main/images/svgcircle.png" width="200"></img>
+
+
 
 ### Path
 
@@ -70,9 +74,18 @@ d="M 100 100 L 300 100 L 200 300 z
 
 * `d` staat voor dat er commando's uitgevoerd moeten worden.
 * `M` staat voor move, dit is het punt waar de tekening moet beginnen. In dit geval begint de tekening dus op 100 vanaf x en 100 vanaf y.
-* Daarna wordt er een lijn `L` aangegeven. Het eerste getal betekent dat de lijn zich 300 pixels vanaf de rand naar rechts beweegt. Vervolgens btekent het tweede getal dat hij in deze lijn ook 100 pixel naar beneden gaat van bovenaf. De lijn gaat eigenlijk naar de coordinaten (300,100). Vervolgens begint er een nieuwe lijn. Hierin gaat er een lijn naar (200,300) dus 100 pixels weer naar links en 300 pixels naar beneden waardoor een schuine lijn onstaat. Als je deze punten met elkaar wilt verbinden geef je dit aan met z om het tekenen te beeindigen.
+* Daarna wordt er een lijn `L` aangegeven. Het eerste getal betekent dat de lijn zich 300 pixels vanaf de rand naar rechts beweegt. Vervolgens btekent het tweede getal dat hij in deze lijn ook 100 pixel naar beneden gaat van bovenaf. De lijn gaat eigenlijk naar de coordinaten (300,100).
+
+ <img src="https://github.com/mandemt/tt-fd/blob/main/images/svgtriangle1.png" width="100"></img>
+
+Vervolgens begint er een nieuwe lijn. Hierin gaat er een lijn naar (200,300) dus 100 pixels weer naar links en 300 pixels naar beneden waardoor een schuine lijn onstaat. 
+
+ <img src="https://github.com/mandemt/tt-fd/blob/main/images/svgtriangle2.png" width="100"></img>
+
+Als je deze punten met elkaar wilt verbinden geef je dit aan met z om het tekenen te beeindigen.
 
 Dit is het resultaat:
 
-screenshots
+ <img src="https://github.com/mandemt/tt-fd/blob/main/images/svgtriangle3.png" width="100"></img>
+
 
