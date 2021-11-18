@@ -55,3 +55,25 @@ Er bestaat ook axisBottom, axisLeft en axisRight en deze werken hetzelfde, maar 
 
 Een transition is een D3 functie die zorgt voor een soepele overgang van de gebeurtenissen zoals `update`, etc.
 Je kunt in een transition aangeven wat er gebeurt met de betreffende objecten en waar ze bijvoorbeeld heen gaan. Als er alleen transition gebruikt wordt, zal een ingebouwde functie uitgevoerd worden die zelf zorgt voor een overgang. Echter is er ook een `.duration()` die zorgt voor hoe lang het duurt en een `.ease` die zorgt voor de manier van overvloeien.
+
+### Scales 
+
+Met scales geef je aan over hoeveel pixels de bars verspreid moeten worden. Dit doe je met `.range`. De range is op welke coordinaten de bar begint, en waar hij eindigt. Dit kan je variabel instellen door een `width` te gebruiken zoals hieronder:
+
+```js
+const width = 500 - margin.left - margin.right; // breedte
+const height = 500 - margin.top - margin.bottom; // hoogte
+const xscale = d3.scaleLinear().range([0, width]); // over hoeveel pixels de bar width verdeeld worden
+const yscale = d3.scaleBand().rangeRound([0, height]).paddingInner(0.1); // over hoeveel pixels de bar height verdeelt worden met tussenruimte
+```
+
+Als je dan vervolgens wilt kiezen over welke waarden deze bar verspreidt wordt, gebruik je een `domain`
+Een domain houdt in welke nummers er binnen de verdeling vallen. Zo kun je in sommige grafieken beter een hoop waarden die haast niet voorkomen deze beter weglaten, of een breuklijn toevoegen. Daarom kun je een domain ook ergens anders dan 0 laten beginnen of juist onder de nul.
+
+Voorbeeld: 
+
+```js
+ xscale.domain([0, d3.max(new_data, (d) => d.keer)]); // over welke getallen de bars verdeeld moeten worden
+ yscale.domain(new_data.map((d) => d.getal)); // hoeveel bars er moeten zijn
+```
+
